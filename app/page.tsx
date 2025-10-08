@@ -116,7 +116,7 @@ export default function Page() {
             <FeatureItem
               icon={<Languages className="h-5 w-5" />}
               title="Multilingual subtitles"
-              desc="Generate subtitles in 200+ languages."
+              desc="Generate subtitles in 150+ languages."
             />
             <FeatureItem
               icon={<Mic2 className="h-5 w-5" />}
